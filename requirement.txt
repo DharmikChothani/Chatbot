@@ -27,3 +27,6 @@ scikit-learn
 
 #gui interface
 streamlit
+
+#huggingface
+langchain-huggingface
